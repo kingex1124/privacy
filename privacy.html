@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WaterReminder Privacy Policy</title>
+<style>
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f8fb;
+    color: #333;
+    line-height: 1.6;
+}
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+}
+h1 {
+    color: #1e88e5;
+}
+h2 {
+    margin-top: 30px;
+    color: #1565c0;
+}
+.lang-switch {
+    margin-bottom: 20px;
+}
+button {
+    padding: 6px 12px;
+    margin-right: 6px;
+    border: none;
+    cursor: pointer;
+    background: #1e88e5;
+    color: white;
+    border-radius: 4px;
+}
+button:hover {
+    background: #1565c0;
+}
+.section { display: none; }
+.section.active { display: block; }
+.footer {
+    margin-top: 40px;
+    font-size: 14px;
+    color: #777;
+}
+</style>
+<script>
+function showLang(lang) {
+    document.querySelectorAll('.section').forEach(el => el.classList.remove('active'));
+    document.getElementById(lang).classList.add('active');
+}
+window.onload = function() {
+    const userLang = navigator.language || navigator.userLanguage;
+    if (userLang.startsWith("zh-TW")) showLang("zh-TW");
+    else if (userLang.startsWith("zh-CN")) showLang("zh-CN");
+    else if (userLang.startsWith("ja")) showLang("ja");
+    else showLang("en");
+}
+</script>
+</head>
+<body>
+<div class="container">
+
+<h1>WaterReminder Privacy Policy</h1>
+
+<div class="lang-switch">
+<button onclick="showLang('zh-TW')">繁體中文</button>
+<button onclick="showLang('zh-CN')">简体中文</button>
+<button onclick="showLang('ja')">日本語</button>
+<button onclick="showLang('en')">English</button>
+</div>
+
+<!-- 繁體中文 -->
+<div id="zh-TW" class="section">
+<h2>隱私權政策</h2>
+<p>WaterReminder 重視您的隱私權。</p>
+
+<h2>資料蒐集</h2>
+<p>本應用程式不會將個人資料上傳或儲存於外部伺服器。</p>
+<p>所有使用者輸入的資料（包含身高、體重、飲水紀錄與設定）皆僅儲存在您的裝置本機。</p>
+
+<h2>資料用途</h2>
+<p>輸入資料僅用於應用程式內部之水分計算與提醒功能。</p>
+
+<h2>第三方服務</h2>
+<p>本版本不包含廣告、分析服務或雲端同步功能。</p>
+
+<h2>兒童隱私</h2>
+<p>本應用程式非專為 13 歲以下兒童設計。</p>
+
+<h2>政策更新</h2>
+<p>本政策可能隨版本更新而調整。</p>
+
+<h2>聯絡方式</h2>
+<p>如有問題，請聯絡：amaochen0110@gmail.com</p>
+</div>
+
+<!-- 简体中文 -->
+<div id="zh-CN" class="section">
+<h2>隐私政策</h2>
+<p>WaterReminder 重视您的隐私。</p>
+
+<h2>信息收集</h2>
+<p>本应用不会将个人数据上传或存储至外部服务器。</p>
+<p>所有数据（包括身高、体重、饮水记录与设置）仅保存在您的设备本地。</p>
+
+<h2>数据用途</h2>
+<p>输入数据仅用于应用内的饮水计算与提醒功能。</p>
+
+<h2>第三方服务</h2>
+<p>本版本不包含广告、分析或云端同步服务。</p>
+
+<h2>儿童隐私</h2>
+<p>本应用不针对 13 岁以下儿童。</p>
+
+<h2>政策更新</h2>
+<p>本政策可能随版本更新而调整。</p>
+
+<h2>联系方式</h2>
+<p>如有问题，请联系：amaochen0110@gmail.com</p>
+</div>
+
+<!-- 日本語 -->
+<div id="ja" class="section">
+<h2>プライバシーポリシー</h2>
+<p>WaterReminder はユーザーのプライバシーを尊重します。</p>
+
+<h2>情報収集</h2>
+<p>本アプリは個人データを外部サーバーへ送信・保存しません。</p>
+<p>入力された情報（身長、体重、記録など）は端末内にのみ保存されます。</p>
+
+<h2>利用目的</h2>
+<p>入力情報は水分計算および通知機能のためだけに使用されます。</p>
+
+<h2>第三者サービス</h2>
+<p>広告、分析、クラウド同期は使用していません。</p>
+
+<h2>子供のプライバシー</h2>
+<p>本アプリは13歳未満の子供を対象としていません。</p>
+
+<h2>ポリシー変更</h2>
+<p>本ポリシーは将来更新される場合があります。</p>
+
+<h2>お問い合わせ</h2>
+<p>お問い合わせ先：amaochen0110@gmail.com</p>
+</div>
+
+<!-- English -->
+<div id="en" class="section">
+<h2>Privacy Policy</h2>
+<p>WaterReminder values your privacy.</p>
+
+<h2>Information Collection</h2>
+<p>This app does not collect, transmit, or store personal data on external servers.</p>
+<p>All user data (height, weight, hydration logs, and settings) are stored locally on your device.</p>
+
+<h2>Data Usage</h2>
+<p>The information entered is used solely for hydration calculation and reminder features within the app.</p>
+
+<h2>Third-Party Services</h2>
+<p>This version does not include advertising, analytics, or cloud synchronization.</p>
+
+<h2>Children's Privacy</h2>
+<p>This app is not directed to children under 13.</p>
+
+<h2>Changes</h2>
+<p>This Privacy Policy may be updated in future versions.</p>
+
+<h2>Contact</h2>
+<p>For questions, contact: amaochen0110@gmail.com</p>
+</div>
+
+<div class="footer">
+© 2026 WaterReminder
+</div>
+
+</div>
+</body>
+</html>
